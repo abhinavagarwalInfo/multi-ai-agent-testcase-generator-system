@@ -303,8 +303,8 @@ We provide platform-specific setup scripts that automate the entire installation
 
 ```bash
 # 1. Extract the project
-unzip qa-testcase-generator.zip
-cd qa-testcase-generator
+unzip multi-ai-agent-testcase-generator-system.zip
+cd multi-ai-agent-testcase-generator-system
 
 # 2. Make setup script executable
 chmod +x setup.sh
@@ -321,10 +321,10 @@ chmod +x setup.sh
 
 ```cmd
 # 1. Extract the project
-# Right-click qa-testcase-generator.zip > Extract All
+# Right-click multi-ai-agent-testcase-generator-system.zip > Extract All
 
 # 2. Open Command Prompt or PowerShell
-cd qa-testcase-generator
+cd multi-ai-agent-testcase-generator-system
 
 # 3. Run automated setup
 setup.bat
@@ -353,7 +353,7 @@ If you prefer manual installation or encounter issues with automated setup:
 
 **Step 1: Clone/Extract**
 ```bash
-cd qa-testcase-generator
+cd multi-ai-agent-testcase-generator-system
 ```
 
 **Step 2: Backend Setup**
@@ -689,7 +689,7 @@ Access the application from **any device** on your network!
 ## 📁 Project Structure
 
 ```
-qa-testcase-generator/
+multi-ai-agent-testcase-generator-system/
 │
 ├── README.md                    # This file
 ├── SETUP.md                     # Detailed setup guide
